@@ -1,0 +1,4 @@
+* text=auto
+*.end text eol=crlf
+*.md text eol=lf
+*.jpg binary

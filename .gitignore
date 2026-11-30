@@ -1,0 +1,26 @@
+# Complete texture payload is distributed separately, not tracked in Git.
+/FRONTEND/
+/GLOBAL/
+/LANGUAGES/
+/TRACKS/
+/scripts/
+/HDTextureBackup/
+/Release/
+*.zip
+*.7z
+*.rar
+*.asi
+*.dll
+*.exe
+*.bun
+*.lzc
+*.bin
+*.tpk
+*.csv
+*.log
+*.ps1
+
+# Release-only Binary installer
+/Installer/
+/Binary/
+*.end
