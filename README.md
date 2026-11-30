@@ -21,25 +21,75 @@ High-definition user interface textures for **Need for Speed: Undercover (PC)**,
 - [Binary v2.8.3](https://github.com/SpeedReflect/Binary/releases) by MaxHwoy.
 - The full HD package also needs sufficient native game memory. The development configuration used Large Address Aware and a 768 MiB native NFS_PP pool; the ASI and texture installer do not apply that executable configuration. See the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md).
 
-## Interactive Vanilla / HD comparison
+## Vanilla vs HD Package
 
-[**Open the interactive comparison gallery**](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/)
+Both configurations use Undercover HD Content Support.
+Only the installed texture package differs.
 
-Drag the divider left or right to reveal Vanilla or HD textures for each matching interface section. Keyboard users can focus a divider and use the arrow keys. Both configurations use HD Content Support; these captures predate final versioning.
+### Startup and Frontend
 
-| Section | Compare |
-| :--- | :--- |
-| Startup warning | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#warning) |
-| Title screen | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#title) |
-| Save selection | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#save-select) |
-| Profile loading dialog | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#profile) |
-| Loading screen | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#loading) |
-| Gameplay – Speedometer | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#speedometer) |
-| Gameplay – Minimap | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#minimap) |
-| Cars / Garage | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#garage) |
-| GPS world map | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#world-map) |
+#### Startup Warning
 
-The gameplay captures differ in camera position, lighting and map orientation; the HUD detail comparisons focus on the interface artwork. The gallery also provides links to the individual images.
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Startup Warning - Vanilla](docs/images/warning-vanilla.png)](docs/images/warning-vanilla.png) | [![Startup Warning - HD Package](docs/images/warning-hd.png)](docs/images/warning-hd.png) |
+
+#### Title Screen
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Title Screen - Vanilla](docs/images/title-vanilla.png)](docs/images/title-vanilla.png) | [![Title Screen - HD Package](docs/images/title-hd.png)](docs/images/title-hd.png) |
+
+#### Save Selection
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Save Selection - Vanilla](docs/images/save-select-vanilla.png)](docs/images/save-select-vanilla.png) | [![Save Selection - HD Package](docs/images/save-select-hd.png)](docs/images/save-select-hd.png) |
+
+#### Profile Loading Dialog
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Profile Loading Dialog - Vanilla](docs/images/profile-vanilla.png)](docs/images/profile-vanilla.png) | [![Profile Loading Dialog - HD Package](docs/images/profile-hd.png)](docs/images/profile-hd.png) |
+
+#### Loading Screen
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Loading Screen - Vanilla](docs/images/loading-vanilla.png)](docs/images/loading-vanilla.png) | [![Loading Screen - HD Package](docs/images/loading-hd.png)](docs/images/loading-hd.png) |
+
+### Gameplay HUD
+
+#### Speedometer
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Speedometer - Vanilla](docs/images/speedometer-vanilla.png)](docs/images/speedometer-vanilla.png) | [![Speedometer - HD Package](docs/images/speedometer-hd.png)](docs/images/speedometer-hd.png) |
+
+#### Minimap
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Minimap - Vanilla](docs/images/minimap-vanilla.png)](docs/images/minimap-vanilla.png) | [![Minimap - HD Package](docs/images/minimap-hd.png)](docs/images/minimap-hd.png) |
+
+### Garage and Navigation
+
+#### Cars / Garage
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![Cars / Garage - Vanilla](docs/images/garage-vanilla.png)](docs/images/garage-vanilla.png) | [![Cars / Garage - HD Package](docs/images/garage-hd.png)](docs/images/garage-hd.png) |
+
+#### GPS World Map
+
+| Vanilla | HD Package |
+| :---: | :---: |
+| [![GPS World Map - Vanilla](docs/images/world-map-vanilla.png)](docs/images/world-map-vanilla.png) | [![GPS World Map - HD Package](docs/images/world-map-hd.png)](docs/images/world-map-hd.png) |
+
+> Click either screenshot to inspect its full resolution.
+
+Gameplay captures may differ in camera position, lighting and map orientation.
+The HUD comparisons focus on the reconstructed interface artwork.
 
 ## Installation and uninstallation
 
