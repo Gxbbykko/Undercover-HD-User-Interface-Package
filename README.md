@@ -1,8 +1,10 @@
 # Undercover HD User Interface Package
 
+![HDContentSupport v1.2.4 Latest](https://img.shields.io/badge/HDContentSupport-v1.2.4%20Latest-2ea44f) ![HD Package Installer v1.2.2 Latest](https://img.shields.io/badge/HD%20Package%20Installer-v1.2.2%20Latest-2ea44f) ![NFS Undercover v1.0.0.1 Compatible](https://img.shields.io/badge/NFS%20Undercover-v1.0.0.1%20Compatible-0078d4)
+
 High-definition user interface textures for **Need for Speed: Undercover (PC)**, reconstructed using vector-based techniques rather than AI upscaling. This package preserves the original interface's visual identity and intended on-screen proportions while improving clarity at modern resolutions.
 
-> Repository preparation in progress. The downloadable texture package will be published separately under GitHub Releases when the final release is ready.
+> Versions above are the designated final project versions; downloadable releases are not yet published. The downloadable texture package will be published separately under GitHub Releases when the final release is ready.
 
 ## Features
 
@@ -19,13 +21,25 @@ High-definition user interface textures for **Need for Speed: Undercover (PC)**,
 - [Binary v2.8.3](https://github.com/SpeedReflect/Binary/releases) by MaxHwoy.
 - The full HD package also needs sufficient native game memory. The development configuration used Large Address Aware and a 768 MiB native NFS_PP pool; the ASI and texture installer do not apply that executable configuration. See the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md).
 
-## Comparison
+## Interactive Vanilla / HD comparison
 
-Both configurations below use Undercover HD Content Support. Only the texture package differs.
+[**Open the interactive comparison gallery**](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/)
 
-| Original textures | HD textures |
-| :---: | :---: |
-| [![Original textures](Screenshots/Before.jpg)](Screenshots/Before.jpg) | [![HD textures](Screenshots/After.jpg)](Screenshots/After.jpg) |
+Drag the divider left or right to reveal Vanilla or HD textures for each matching interface section. Keyboard users can focus a divider and use the arrow keys. Both configurations use HD Content Support; these captures predate final versioning.
+
+| Section | Compare |
+| :--- | :--- |
+| Startup warning | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#warning) |
+| Title screen | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#title) |
+| Save selection | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#save-select) |
+| Profile loading dialog | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#profile) |
+| Loading screen | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#loading) |
+| Gameplay – Speedometer | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#speedometer) |
+| Gameplay – Minimap | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#minimap) |
+| Cars / Garage | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#garage) |
+| GPS world map | [Open slider](https://gxbbykko.github.io/Undercover-HD-User-Interface-Package/#world-map) |
+
+The gameplay captures differ in camera position, lighting and map orientation; the HUD detail comparisons focus on the interface artwork. The gallery also provides links to the individual images.
 
 ## Installation and uninstallation
 
