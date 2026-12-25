@@ -1,27 +1,68 @@
 # Undercover HD User Interface Package
 
-![HDContentSupport v1.2.4 Latest](https://img.shields.io/badge/HDContentSupport-v1.2.4%20Latest-2ea44f) ![HD Package Installer v1.2.2 Latest](https://img.shields.io/badge/HD%20Package%20Installer-v1.2.2%20Latest-2ea44f) ![NFS Undercover v1.0.0.1 Compatible](https://img.shields.io/badge/NFS%20Undercover-v1.0.0.1%20Compatible-0078d4)
+![HDContentSupport v1.2.4](https://img.shields.io/badge/HDContentSupport-v1.2.4-2ea44f) ![HD Package Installer v1.2.2](https://img.shields.io/badge/HD%20Package%20Installer-v1.2.2-2ea44f) ![NFS Undercover v1.0.0.1 Compatible](https://img.shields.io/badge/NFS%20Undercover-v1.0.0.1%20Compatible-0078d4)
 
-High-definition user interface textures for **Need for Speed: Undercover (PC)**, reconstructed using vector-based techniques rather than AI upscaling. This package preserves the original interface's visual identity and intended on-screen proportions while improving clarity at modern resolutions.
+High-definition user interface textures for **Need for Speed: Undercover (PC)**, upscaled from the original texture exports using separate RGB and alpha processing. The final package preserves the original interface's visual identity and intended on-screen proportions while improving clarity at modern resolutions.
 
 > Versions above are the designated final project versions; downloadable releases are not yet published. The downloadable texture package will be published separately under GitHub Releases when the final release is ready.
 
 ## Features
 
-- Reconstructed fonts, HUD, speedometer and minimap artwork.
-- Higher-resolution frontend, loading screens, controller prompts, manufacturer logos, vinyl thumbnails and map artwork.
-- 33 native texture archives; no external texture replacement loader.
-- Binary installation with an optional backup and an uninstallation workflow that restores the preserved files.
+- 4× standard UI textures and fonts, with a 2× policy for maps, dynamic artwork and selected oversized textures.
+- Higher-resolution frontend, loading screens, Xbox/PlayStation/keyboard prompts, manufacturer logos, HUD and map artwork.
+- 1,560 upgraded DDS occurrences (1,046 unique DDS hashes), rebuilt into 33 verified game archive/cache paths; no external texture replacement loader.
+- Corrected APT and FEng glyph coordinates; synchronized DYNTEX streaming cache and 11 untouched original color-grading LUTs.
+- Automated PowerShell installation, optional durable game-directory backup, verified uninstallation and recovery; manual Binarius User Mode installation remains available.
 
 ## Requirements
 
 - Need for Speed: Undercover PC, supported 1.0.0.1 executable profile.
 - [NFS Undercover FusionFix](https://github.com/ThirteenAG/WidescreenFixesPack/releases).
 - [Undercover HD Content Support](https://github.com/Gxbbykko/UndercoverHDContentSupport).
-- [Binary v2.8.3](https://github.com/SpeedReflect/Binary/releases) by MaxHwoy.
+- Windows, PowerShell 7, and 64-bit Python 3.8+ for the automatic menu and archive rebuild.
+- [Binary v2.8.3](https://github.com/SpeedReflect/Binary/releases) by MaxHwoy (manual User Mode only).
 - The full HD package also needs sufficient native game memory. The development configuration used Large Address Aware and a 768 MiB native NFS_PP pool; the ASI and texture installer do not apply that executable configuration. See the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md).
 
-## Vanilla vs HD Package
+## Animated texture comparisons
+
+These galleries alternate between the exact original DDS payloads and the final HD payloads, using the same display dimensions, layout and background. Each state holds for two seconds. Full packs are shown across multiple pages where needed; click an animation to open it at its native preview size.
+
+### All controller and keyboard prompts
+
+[![Native, Xbox and PlayStation prompt comparison (55 textures)](docs/comparisons/prompts.gif)](docs/comparisons/prompts.gif)
+
+### Font clarity
+
+[![Font atlas comparison (13 distinct atlas pairs)](docs/comparisons/fonts.gif)](docs/comparisons/fonts.gif)
+
+The full atlases and matching detail crops cover 19 changed font records, with identical duplicate pairs shown once. Font RGB and alpha use PBRify V4 and HDcube4Plus-B, respectively; the other categories use HDcube4Plus-B for both channels.
+
+### Loading screen (4 textures)
+
+[![Loading textures](docs/comparisons/loading.gif)](docs/comparisons/loading.gif)
+
+### Boot flow (31 textures)
+
+[![Boot flow textures](docs/comparisons/bootflow.gif)](docs/comparisons/bootflow.gif)
+
+### Manufacturer logos (35 textures)
+
+[![Manufacturer logos](docs/comparisons/logos.gif)](docs/comparisons/logos.gif)
+
+### Gameplay HUD (92 textures)
+
+[![Gameplay HUD textures](docs/comparisons/hud.gif)](docs/comparisons/hud.gif)
+
+### District world map (9 textures)
+
+[![District world map texture comparison](docs/comparisons/district.gif)](docs/comparisons/district.gif)
+
+> These are animated previews of the actual texture payloads, not additional game mods or gameplay captures. GIF color palettes can slightly reduce color precision. The [comparison report](docs/comparisons/ComparisonReport.json) records the verified preview sizes, frame counts and hashes.
+
+## In-game comparison screenshots (earlier build)
+
+<details>
+<summary>Show earlier in-game screenshots</summary>
 
 Both configurations use Undercover HD Content Support.
 Only the installed texture package differs.
@@ -89,11 +130,13 @@ Only the installed texture package differs.
 > Click either screenshot to inspect its full resolution.
 
 Gameplay captures may differ in camera position, lighting and map orientation.
-The HUD comparisons focus on the reconstructed interface artwork.
+These screenshots document the earlier development build. The animated texture previews above use the final frozen build.
+
+</details>
 
 ## Installation and uninstallation
 
-See [Installation.md](Installation.md) for the Binary workflow, backup behavior and restoration precautions. The repository source ZIP is not the complete texture package; use the eventual release asset instead.
+See [Installation.md](Installation.md) for the automated PowerShell workflow, optional game-directory backup, manual Binarius workflow, and restoration precautions. The repository source ZIP is not the complete texture package; use the release asset instead when published.
 
 ## Project relationship
 
@@ -105,7 +148,9 @@ The texture package is optional artwork. The separate [HD Content Support framew
 - AeroWidescreen — HD Content Support methodology that informed the separate framework.
 - ThirteenAG and FusionFix contributors — game fixes and compatibility.
 - MaxHwoy — Binary.
-- Gxbbykko — project development and HD interface reconstruction.
+- Kim2091 — PBRify project.
+- HDcube model authors — HDcube4Plus-B upscaling.
+- Gxbbykko — project development, HD interface processing, native archive integration and testing.
 
 Project-owned code, installer scripts and documentation are licensed under [GNU GPL v3](LICENSE), version 3 only. Original game assets, trademarks and third-party material remain subject to their respective owners' rights and licenses; this repository does not grant rights to redistribute those materials. See [NOTICE.md](NOTICE.md).
 

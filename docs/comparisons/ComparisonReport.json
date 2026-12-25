@@ -1,0 +1,73 @@
+{
+  "profile_sha256": "53b74ff87d0ee907b662c22dd0e92640de884bb8cad63da731a8275e531f60b8",
+  "groups": {
+    "native": 19,
+    "xbox": 18,
+    "playstation": 18,
+    "fonts": 13,
+    "loading": 4,
+    "bootflow": 31,
+    "logos": 35,
+    "hud": 92,
+    "district": 9
+  },
+  "methodology": "Frozen exact DDS payloads; identical bicubic fit/crop; equal two-second holds; GIF shared 256-color palette per pair.",
+  "previews": [
+    {
+      "name": "prompts.gif",
+      "frames": 2,
+      "width": 1440,
+      "height": 1152,
+      "sha256": "d4f4160f9d524fecde7df4010b584fd0548c94158a337916733dda5be722af78",
+      "bytes": 461659
+    },
+    {
+      "name": "fonts.gif",
+      "frames": 8,
+      "width": 1280,
+      "height": 694,
+      "sha256": "8418539e9bd86233d7cff76d17bc07b6a92b59393044bfb60a5d9e3fcc619dfc",
+      "bytes": 1038222
+    },
+    {
+      "name": "loading.gif",
+      "frames": 2,
+      "width": 1280,
+      "height": 726,
+      "sha256": "136957d22121794b5622f12a4d329588193ae8ee0d4d7fc3d5c73ff74fadca58",
+      "bytes": 191023
+    },
+    {
+      "name": "bootflow.gif",
+      "frames": 6,
+      "width": 1280,
+      "height": 855,
+      "sha256": "51a99cf6d12966359faaf7dd5e8dd18719cf5ce4d561159099bcd03162d4ad86",
+      "bytes": 522279
+    },
+    {
+      "name": "logos.gif",
+      "frames": 6,
+      "width": 1280,
+      "height": 615,
+      "sha256": "7a7903236c35dfdaa5be150b6f4e59b425bd7fb77ed32cff98d9433e624313b1",
+      "bytes": 387751
+    },
+    {
+      "name": "hud.gif",
+      "frames": 10,
+      "width": 1280,
+      "height": 884,
+      "sha256": "f86c34988e3813a47804cae5e4f118b9820328584ed3b6dfa4a2ade14bfbd822",
+      "bytes": 1203823
+    },
+    {
+      "name": "district.gif",
+      "frames": 2,
+      "width": 1280,
+      "height": 1200,
+      "sha256": "b65093c06c2de88d78f57fda893a68549c2194c7edc21941187f7747ebd95504",
+      "bytes": 1271745
+    }
+  ]
+}
