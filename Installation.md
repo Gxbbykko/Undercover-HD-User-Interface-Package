@@ -1,11 +1,11 @@
 # Installation and uninstallation
 
-These instructions apply to the complete HD User Interface Package release, not to the repository source ZIP. Release publication is pending.
+These instructions apply to the published [HD User Interface Package v1.2.8](https://github.com/Gxbbykko/Undercover-HD-User-Interface-Package/releases/tag/v1.2.8), not to the repository source ZIP. Download the attached `UndercoverHDUI-BinariusInstaller-Release-Auto.zip` release asset.
 
 ## Requirements
 
 - A compatible Need for Speed: Undercover PC installation with the tested pre-HD version of the game's texture archives, including the original versions of the prerequisite controller packs.
-- Install the required FusionFix and Undercover HD Content Support components for the supported executable. Follow the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md) and native memory requirements. The texture installer does not patch the executable, ASI or configuration.
+- Install the required FusionFix components and [Undercover HD Content Support v1.2.4.6 Final](https://www.nexusmods.com/needforspeedundercover/mods/12). The full package was validated on the exact Large Address Aware title profile (MD5 `7D7B0ECE1FE0F52D4622282C412B6761`). On this profile the final ASI expands the native NFS_PP pool to 768 MiB before initialization, without changing the executable on disk. Follow the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md). The texture installer itself does not patch the executable, ASI or configuration.
 - Windows, PowerShell 7 and an installed 64-bit Python 3.8 or newer. Binarius/Binary is necessary only if you prefer the manual User Mode workflow.
 - Reserve at least 3 GiB of free space on the installer work volume and space for the optional backup and temporary file replacements.
 

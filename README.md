@@ -1,10 +1,16 @@
 # Undercover HD User Interface Package
 
-![HDContentSupport v1.2.4](https://img.shields.io/badge/HDContentSupport-v1.2.4-2ea44f) ![HD Package Installer v1.2.2](https://img.shields.io/badge/HD%20Package%20Installer-v1.2.2-2ea44f) ![NFS Undercover v1.0.0.1 Compatible](https://img.shields.io/badge/NFS%20Undercover-v1.0.0.1%20Compatible-0078d4)
+![HDContentSupport v1.2.4.6 Final](https://img.shields.io/badge/HDContentSupport-v1.2.4.6%20Final-2ea44f) ![HD Package Installer v1.2.8 Latest](https://img.shields.io/badge/HD%20Package%20Installer-v1.2.8%20Latest-2ea44f) ![NFS Undercover v1.0.0.1 Compatible](https://img.shields.io/badge/NFS%20Undercover-v1.0.0.1%20Compatible-0078d4)
 
 High-definition user interface textures for **Need for Speed: Undercover (PC)**, upscaled from the original texture exports using separate RGB and alpha processing. The final package preserves the original interface's visual identity and intended on-screen proportions while improving clarity at modern resolutions.
 
-> Versions above are the designated final project versions; downloadable releases are not yet published. The downloadable texture package will be published separately under GitHub Releases when the final release is ready.
+## Official downloads
+
+[![Download HD Package Installer v1.2.8](https://img.shields.io/badge/GitHub-Download%20v1.2.8-24292E?style=for-the-badge&logo=github)](https://github.com/Gxbbykko/Undercover-HD-User-Interface-Package/releases/tag/v1.2.8)
+
+[![Download HD Content Support v1.2.4.6 Final](https://img.shields.io/badge/Nexus%20Mods-Download%20HD%20Content%20Support-DA8E35?style=for-the-badge)](https://www.nexusmods.com/needforspeedundercover/mods/12)
+
+The **v1.2.8** texture package is available on [GitHub Releases](https://github.com/Gxbbykko/Undercover-HD-User-Interface-Package/releases/tag/v1.2.8). Download the attached `UndercoverHDUI-BinariusInstaller-Release-Auto.zip` asset, not GitHub's automatically generated source code archive. **HD Content Support v1.2.4.6 Final** is distributed separately through Nexus Mods; it is not bundled with the texture installer.
 
 ## Features
 
@@ -18,10 +24,10 @@ High-definition user interface textures for **Need for Speed: Undercover (PC)**,
 
 - Need for Speed: Undercover PC, supported 1.0.0.1 executable profile.
 - [NFS Undercover FusionFix](https://github.com/ThirteenAG/WidescreenFixesPack/releases).
-- [Undercover HD Content Support](https://github.com/Gxbbykko/UndercoverHDContentSupport).
+- [Undercover HD Content Support v1.2.4.6 Final](https://github.com/Gxbbykko/UndercoverHDContentSupport) ([Nexus Mods download](https://www.nexusmods.com/needforspeedundercover/mods/12)).
 - Windows, PowerShell 7, and 64-bit Python 3.8+ for the automatic menu and archive rebuild.
 - [Binary v2.8.3](https://github.com/SpeedReflect/Binary/releases) by MaxHwoy (manual User Mode only).
-- The full HD package also needs sufficient native game memory. The development configuration used Large Address Aware and a 768 MiB native NFS_PP pool; the ASI and texture installer do not apply that executable configuration. See the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md).
+- The full HD package was validated with the supported Large Address Aware title profile (MD5 `7D7B0ECE1FE0F52D4622282C412B6761`). HD Content Support v1.2.4.6 expands the native NFS_PP pool from 569 MiB to 768 MiB in-process on that exact profile before initialization; it does not modify the executable on disk. Follow the [framework compatibility notes](https://github.com/Gxbbykko/UndercoverHDContentSupport/blob/main/docs/Compatibility.md). Other executable profiles or modifications are not automatically compatible with this specific installer.
 
 ## Animated texture comparisons
 
@@ -136,7 +142,7 @@ These screenshots document the earlier development build. The animated texture p
 
 ## Installation and uninstallation
 
-See [Installation.md](Installation.md) for the automated PowerShell workflow, optional game-directory backup, manual Binarius workflow, and restoration precautions. The repository source ZIP is not the complete texture package; use the release asset instead when published.
+See [Installation.md](Installation.md) for the automated PowerShell workflow, optional game-directory backup, manual Binarius workflow, and restoration precautions. The repository source ZIP is not the complete texture package; use the [published release asset](https://github.com/Gxbbykko/Undercover-HD-User-Interface-Package/releases/tag/v1.2.8) instead.
 
 ## Project relationship
 
